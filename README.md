@@ -206,7 +206,7 @@ git commit -m "Initial commit of Django signals and Rectangle class solutions"
 git branch -M main
 
 # 5. Add your remote GitHub repository URL
-git remote add origin https://github.com/k-arivazhagan/<YOUR_REPO_NAME>.git
+git remote add origin https://github.com/K-ARIVAZHAGAN/Django-Trainee-at-Accuknox.git
 
 # 6. Push code to your repository
 git push -u origin main
